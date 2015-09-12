@@ -16,7 +16,7 @@
 ### Sources
 * For ROM Base: https://github.com/temasek
 * For Device Tree and Blobs: https://github.com/Cyanogenmod
-* For kernel: https://github.com/zeroblade1984/Yureka-64bit
+* For kernels: https://github.com/zeroblade1984
 
 ### How to install
 **COMING FROM ANOTHER ROM**
