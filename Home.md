@@ -1,5 +1,4 @@
-# Unofficial CM12.1 Temasek Nightlies for Yuphoria and Yureka
-
+# Unofficial CM12.1 Temasek Nightlies
 ***
 
 ### Credits:
@@ -46,3 +45,4 @@
 Yureka
 
 ### [YUPHORIA](https://github.com/zeroblade1984/Temasek/wiki/Yuphoria)
+### [ARMANI](https://github.com/zeroblade1984/Temasek/wiki/Armani)
