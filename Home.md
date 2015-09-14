@@ -1,4 +1,4 @@
-# Unofficial CM12.1 Temasek Nightlies
+# Unofficial CM12.1 Temasek Nightlies(Xcelerated)
 ***
 
 ### Credits:
