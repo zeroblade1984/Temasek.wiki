@@ -1,5 +1,11 @@
 ### DOWNLOADS AND CHANGELOG FOR ARMANI
 
+### September 18, 2015
+* Temasek v17
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24052804347818156)<br>
+
 ### September 14, 2015
 * Temasek v16.9
 * full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
