@@ -1,5 +1,12 @@
 ### DOWNLOADS AND CHANGELOG FOR ARMANI
 
+### October 7, 2015
+* Fixed power profiles not sticking
+* Temasek v17.6
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24052804347831658)<br>
+
 ### September 26, 2015
 * Temasek v17.3
 * full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
