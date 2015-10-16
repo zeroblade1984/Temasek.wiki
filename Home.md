@@ -42,5 +42,5 @@
 
 ### DOWNLOADS AND CHANGELOGS
 
-### [ARMANI](https://github.com/zeroblade1984/Temasek/wiki/Armani)
+### [ARMANI](https://github.com/zeroblade1984/Temasek/wiki/Xiaomi-Redmi-1S)
 ### [E7WIFI](https://github.com/zeroblade1984/Temasek/wiki/LG-GPad-7.0-Wifi)
