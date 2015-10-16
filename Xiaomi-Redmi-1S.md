@@ -5,7 +5,7 @@
 * Temasek v18
 * full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
 
-Download from [here](https://www.androidfilehost.com/?fid=24052804347838422)<br>
+Download from [here](https://www.androidfilehost.com/?fid=24052804347838870)<br>
 
 ### October 7, 2015
 * Fixed power profiles not sticking
