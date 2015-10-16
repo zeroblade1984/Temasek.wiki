@@ -42,6 +42,5 @@
 
 ### DOWNLOADS AND CHANGELOGS
 
-### [YUREKA](https://github.com/zeroblade1984/Temasek/wiki/Yureka)
-### [YUPHORIA](https://github.com/zeroblade1984/Temasek/wiki/Yuphoria)
 ### [ARMANI](https://github.com/zeroblade1984/Temasek/wiki/Armani)
+### [E7WIFI](https://github.com/zeroblade1984/Temasek/wiki/GPad)
