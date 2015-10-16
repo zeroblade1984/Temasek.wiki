@@ -1,6 +1,6 @@
 ### DOWNLOADS AND CHANGELOG FOR ARMANI
 
-### October 7, 2015
+### October 16, 2015
 * This is still using the older source
 * Temasek v18
 * full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
