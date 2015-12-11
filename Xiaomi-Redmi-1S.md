@@ -1,5 +1,12 @@
 ### DOWNLOADS AND CHANGELOG FOR ARMANI
 
+### December 11 2015
+* New kernel base
+* Temasek v18.6(might be the last)
+* full change log can be found [here](https://github.com/temasek/Changelogs/commits/cm-12.1)
+
+Download from [here](https://www.androidfilehost.com/?fid=24269982087015204)<br>
+
 ### October 16, 2015
 * This is still using the older source
 * Temasek v18
